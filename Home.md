@@ -11,7 +11,7 @@ Here you can find more detailed examples of how to use settings of each type.
 * [boolean]
 * [ab_test]
 * cron
-* obj_model
+* [obj_model]
 * uri
 * throttle
 * range
@@ -20,3 +20,4 @@ Here you can find more detailed examples of how to use settings of each type.
 [integer]: https://github.com/vinistock/sail/wiki/Integer
 [boolean]: https://github.com/vinistock/sail/wiki/Boolean
 [ab_test]: https://github.com/vinistock/sail/wiki/AB-Test
+[obj_model]: https://github.com/vinistock/sail/wiki/Obj-model
