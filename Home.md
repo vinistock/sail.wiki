@@ -8,7 +8,7 @@ Here you can find more detailed examples of how to use settings of each type.
 * float
 * date
 * string
-* boolean
+* [boolean]
 * ab_test
 * cron
 * obj_model
@@ -16,3 +16,5 @@ Here you can find more detailed examples of how to use settings of each type.
 * throttle
 * range
 * array
+
+[boolean]: https://github.com/vinistock/sail/wiki/Boolean
