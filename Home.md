@@ -9,7 +9,7 @@ Here you can find more detailed examples of how to use settings of each type.
 * date
 * string
 * [boolean]
-* ab_test
+* [ab_test]
 * cron
 * obj_model
 * uri
@@ -18,3 +18,4 @@ Here you can find more detailed examples of how to use settings of each type.
 * array
 
 [boolean]: https://github.com/vinistock/sail/wiki/Boolean
+[ab_test]: https://github.com/vinistock/sail/wiki/AB-Test
