@@ -12,7 +12,7 @@ class User < ApplicationRecord
   .
 
   def submit_answer
-    answer.submit! unless answers.count >= Sail::Setting.get(:maximum_submissions)
+    answer.submit! unless answers.count >= Sail.get(:maximum_submissions)
   end
 end
 ```
