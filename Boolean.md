@@ -12,7 +12,7 @@ class User < ApplicationRecord
   .
 
   def notify
-    Notifier.new(self).deliver if Sail::Setting.get(:enable_notifier)
+    Notifier.new(self).deliver if Sail.get(:enable_notifier)
   end
 end
 ```
@@ -23,7 +23,7 @@ This second scenario uses a Boolean setting to decide which template partial to 
 # app/views/notifications/index.html.erb
 
 <div>
-  <% if Sail::Setting.get(:use_notifications_v2) %>
+  <% if Sail.get(:use_notifications_v2) %>
     <%= render(partial: 'notifications/index_v2' %>
   <% else %>
     <%= render(partial: 'notifications/index_v1' %>
