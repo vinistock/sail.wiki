@@ -11,7 +11,7 @@ class User < ApplicationRecord
   .
 
   def send_promotional_email
-    if Sail::Setting.get(:enable_new_promotional_email_tests)
+    if Sail.get(:enable_new_promotional_email_tests)
       Mailer.new_promotional_email(to: "someone@domain.com").deliver_now
     else
       Mailer.old_promotional_email(to: "someone@domain.com").deliver_now
