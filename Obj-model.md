@@ -5,7 +5,7 @@ Obj model type settings return the class for a given model from the Rails applic
 ```ruby
 class ArticlesController < ApplicationController
   def index
-    Sail::Setting.get(:model_for_articles).where(author: "John")
+    Sail.get(:model_for_articles).where(author: "John")
   end
 end
 ```
