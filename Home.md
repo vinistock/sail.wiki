@@ -7,7 +7,7 @@ Details on how to use each type of setting can be found here.
 * [integer]
 * [float]
 * [date]
-* string
+* [string]
 * [boolean]
 * [ab_test]
 * [cron]
@@ -27,4 +27,5 @@ Details on how to use each type of setting can be found here.
 [throttle]: https://github.com/vinistock/sail/wiki/Throttle
 [date]: https://github.com/vinistock/sail/wiki/Date
 [cron]: https://github.com/vinistock/sail/wiki/Cron
+[string]: https://github.com/vinistock/sail/wiki/String
 
