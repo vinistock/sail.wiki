@@ -4,6 +4,7 @@
 
 ```ruby
 Sail.set(:my_date_setting, "2019-01-01 10:00")
+Sail.set(:my_date_setting, DateTime.now)
 ```
 
 ## Getting
