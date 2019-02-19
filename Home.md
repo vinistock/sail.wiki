@@ -15,10 +15,11 @@ Details on how to use each type of setting can be found here.
 * uri
 * throttle
 * range
-* array
+* [array]
 
 [integer]: https://github.com/vinistock/sail/wiki/Integer
 [boolean]: https://github.com/vinistock/sail/wiki/Boolean
 [ab_test]: https://github.com/vinistock/sail/wiki/AB-Test
 [obj_model]: https://github.com/vinistock/sail/wiki/Obj-model
 [float]: https://github.com/vinistock/sail/wiki/Float
+[array]: https://github.com/vinistock/sail/wiki/Array
