@@ -6,7 +6,7 @@ Details on how to use each type of setting can be found here.
 
 * [integer]
 * [float]
-* date
+* [date]
 * string
 * [boolean]
 * [ab_test]
@@ -25,3 +25,4 @@ Details on how to use each type of setting can be found here.
 [array]: https://github.com/vinistock/sail/wiki/Array
 [range]: https://github.com/vinistock/sail/wiki/Range
 [throttle]: https://github.com/vinistock/sail/wiki/Throttle
+[date]: https://github.com/vinistock/sail/wiki/Date
