@@ -1,6 +1,4 @@
-# Welcome to the Sail wiki!
-
-## Setting usage
+# Setting usage
 
 Details on how to use each type of setting can be found here.
 
