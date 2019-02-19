@@ -1,4 +1,24 @@
 # Boolean type settings
+## Setting
+
+```ruby
+Sail.set(:my_setting, true)
+Sail.set(:my_setting, "true")
+```
+
+## Getting
+
+```ruby
+Sail.get(:my_setting)
+=> true
+
+Sail.get(:my_setting) do |setting_value|
+  puts setting_value
+end
+=> true
+```
+
+## Examples
 
 Boolean settings are typically used as feature flags. They can be used to enable or disable some functionality or to hide a portion of screen, for instance. This makes it a good fit for testing new functionality in a controlled way.
 
