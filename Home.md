@@ -5,7 +5,7 @@
 Here you can find more detailed examples of how to use settings of each type.
 
 * [integer]
-* float
+* [float]
 * date
 * string
 * [boolean]
@@ -21,3 +21,4 @@ Here you can find more detailed examples of how to use settings of each type.
 [boolean]: https://github.com/vinistock/sail/wiki/Boolean
 [ab_test]: https://github.com/vinistock/sail/wiki/AB-Test
 [obj_model]: https://github.com/vinistock/sail/wiki/Obj-model
+[float]: https://github.com/vinistock/sail/wiki/Float
