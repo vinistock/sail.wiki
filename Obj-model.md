@@ -4,6 +4,7 @@
 
 ```ruby
 Sail.set(:my_model_setting, "Post")
+Sail.set(:my_model_setting, Post)
 ```
 
 ## Getting
