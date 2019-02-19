@@ -14,7 +14,7 @@ Details on how to use each type of setting can be found here.
 * [obj_model]
 * uri
 * throttle
-* range
+* [range]
 * [array]
 
 [integer]: https://github.com/vinistock/sail/wiki/Integer
@@ -23,3 +23,4 @@ Details on how to use each type of setting can be found here.
 [obj_model]: https://github.com/vinistock/sail/wiki/Obj-model
 [float]: https://github.com/vinistock/sail/wiki/Float
 [array]: https://github.com/vinistock/sail/wiki/Array
+[range]: https://github.com/vinistock/sail/wiki/Range
