@@ -4,6 +4,7 @@
 
 ```ruby
 Sail.set(:my_uri_setting, "https://github.com")
+Sail.set(:my_uri_setting, URI("https://github.com"))
 ```
 
 ## Getting
