@@ -10,7 +10,7 @@ Details on how to use each type of setting can be found here.
 * string
 * [boolean]
 * [ab_test]
-* cron
+* [cron]
 * [obj_model]
 * uri
 * [throttle]
@@ -26,3 +26,5 @@ Details on how to use each type of setting can be found here.
 [range]: https://github.com/vinistock/sail/wiki/Range
 [throttle]: https://github.com/vinistock/sail/wiki/Throttle
 [date]: https://github.com/vinistock/sail/wiki/Date
+[cron]: https://github.com/vinistock/sail/wiki/Cron
+
