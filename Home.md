@@ -13,7 +13,7 @@ Details on how to use each type of setting can be found here.
 * cron
 * [obj_model]
 * uri
-* throttle
+* [throttle]
 * [range]
 * [array]
 
@@ -24,3 +24,4 @@ Details on how to use each type of setting can be found here.
 [float]: https://github.com/vinistock/sail/wiki/Float
 [array]: https://github.com/vinistock/sail/wiki/Array
 [range]: https://github.com/vinistock/sail/wiki/Range
+[throttle]: https://github.com/vinistock/sail/wiki/Throttle
