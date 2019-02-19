@@ -1,8 +1,8 @@
 # Welcome to the Sail wiki!
 
-## Examples on setting usage
+## Setting usage
 
-Here you can find more detailed examples of how to use settings of each type.
+Details on how to use each type of setting can be found here.
 
 * [integer]
 * [float]
