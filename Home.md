@@ -15,6 +15,12 @@ Details on how to use each type of setting can be found here.
 * [range]
 * [array]
 
+# Contributing
+
+Contributions of any type are very welcome. Feedbacks, ideas, suggestions, bug reports or code contributions.
+
+If you'd like to add a new setting type, please refer to the [quick guide].
+
 [integer]: https://github.com/vinistock/sail/wiki/Integer
 [boolean]: https://github.com/vinistock/sail/wiki/Boolean
 [ab_test]: https://github.com/vinistock/sail/wiki/AB-Test
@@ -27,4 +33,4 @@ Details on how to use each type of setting can be found here.
 [cron]: https://github.com/vinistock/sail/wiki/Cron
 [string]: https://github.com/vinistock/sail/wiki/String
 [uri]: https://github.com/vinistock/sail/wiki/Uri
-
+[quick guide]: https://github.com/vinistock/sail/wiki/Creating-new-setting-types
