@@ -2,10 +2,10 @@
 
 This is a quick guide to create new settings types in Sail. Adding a new setting type is pretty straight forward. There are 4 steps (some are not always needed).
 
-1. [Create new class for type](create-new-class-for-type)
-2. [Add new type to Setting](add-new-type-to-setting)
-3. [Add validations to Setting](add-validations-to-setting) (optional)
-4. [Add specific view input](add-specific-view-input) (optional)
+1. [Create new class for type](#create-new-class-for-type)
+2. [Add new type to Setting](#add-new-type-to-setting)
+3. [Add validations to Setting](#add-validations-to-setting) (optional)
+4. [Add specific view input](#add-specific-view-input) (optional)
 
 ## Create new class for type
 
