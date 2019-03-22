@@ -14,6 +14,7 @@ Details on how to use each type of setting can be found here.
 * [throttle]
 * [range]
 * [array]
+* [locales]
 
 # Contributing
 
@@ -33,4 +34,5 @@ If you'd like to add a new setting type, please refer to the [quick guide].
 [cron]: https://github.com/vinistock/sail/wiki/Cron
 [string]: https://github.com/vinistock/sail/wiki/String
 [uri]: https://github.com/vinistock/sail/wiki/Uri
+[locales]: https://github.com/vinistock/sail/wiki/Locales
 [quick guide]: https://github.com/vinistock/sail/wiki/Creating-new-setting-types
