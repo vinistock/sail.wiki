@@ -14,6 +14,7 @@ Details on how to use each type of setting can be found here.
 * [throttle]
 * [range]
 * [array]
+* [set]
 * [locales]
 
 # Contributing
@@ -28,6 +29,7 @@ If you'd like to add a new setting type, please refer to the [quick guide].
 [obj_model]: https://github.com/vinistock/sail/wiki/Obj-model
 [float]: https://github.com/vinistock/sail/wiki/Float
 [array]: https://github.com/vinistock/sail/wiki/Array
+[set]: https://github.com/vinistock/sail/wiki/Set
 [range]: https://github.com/vinistock/sail/wiki/Range
 [throttle]: https://github.com/vinistock/sail/wiki/Throttle
 [date]: https://github.com/vinistock/sail/wiki/Date
