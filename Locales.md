@@ -13,7 +13,7 @@ Sail.set(:my_locales_setting, "en;es")
 Sail.get(:my_locales_setting)
 => true
 
-Sail.get(:my_array_setting) do |setting_value|
+Sail.get(:my_locales_setting) do |setting_value|
   puts setting_value
 end
 => true
